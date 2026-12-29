@@ -218,6 +218,10 @@ class CropScene extends Konva.Group {
 			height,
 			scaleX: 1,
 			scaleY: 1,
+			// The parent group handles rotation. Keep the crop rectangle aligned with the image.
+			rotation: 0,
+			skewX: 0,
+			skewY: 0,
 		});
 		this._cropTransformer.absolutePosition(this._clipRect.absolutePosition());
 		this._clipGroup.clip({
